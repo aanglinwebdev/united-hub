@@ -33,7 +33,8 @@ export default function Home() {
                 <img
                   src={article.urlToImage}
                   alt={article.title}
-                  className="w-full h-40 object-cover rounded-lg mb-2"
+                  
+                  className="w-full h-48 object-cover object-top"
                 />
               )}
               <h3 className="font-semibold">{article.title}</h3>
