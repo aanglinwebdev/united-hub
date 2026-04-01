@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { fetchNews } from "../services/NewsService";
 import StandingsTable from "../components/StandingsTable";
+import TopScorers from "../components/TopScorers";
 
 export default function Home() {
   const [articles, setArticles] = useState([]);
@@ -66,6 +67,7 @@ export default function Home() {
         </h2>
 
         <StandingsTable />
+        <TopScorers />
       </div>
 
     </div>
