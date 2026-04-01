@@ -16,3 +16,10 @@ export async function fetchMatches() {
 
   return data.response || [];
 }
+
+// src/services/footballService.js
+import standings from "../data/Standings";
+
+export async function fetchStandings() {
+  return standings;
+}
