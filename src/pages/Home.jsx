@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { fetchNews } from "../services/NewsService";
 import StandingsTable from "../components/StandingsTable";
 import TopScorers from "../components/TopScorers";
+import FanDashboard from "../components/FanDashboard";
 
 export default function Home() {
   const [articles, setArticles] = useState([]);
@@ -60,15 +61,8 @@ export default function Home() {
         )}
       </div>
 
-      {/* RIGHT SIDE - STANDINGS */}
-      <div className="w-full md:w-1/3">
-        <h2 className="text-xl font-bold mb-4">
-          Premier League Standings
-        </h2>
-
-        <StandingsTable />
-        <TopScorers />
-      </div>
+      {/* RIGHT SIDE - Fan Dashboard */}
+      <FanDashboard />
 
     </div>
   );
